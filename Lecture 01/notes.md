@@ -43,9 +43,3 @@
 
 ## 3. Key Takeaway
 > **DSA is a tool inside LLD.** First design the **entities, relationships, and boundaries** (LLD), then plug in **algorithms & data structures** (DSA) where needed.
-
-## Code
-See [index.js](./index.js) for a JavaScript skeleton of Maurya's LLD-first **QuickRide** structure:
-```bash
-node "Lecture 01/index.js"
-```

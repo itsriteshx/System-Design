@@ -29,8 +29,18 @@ Follow the **[LLD Full YouTube Playlist](https://www.youtube.com/playlist?list=P
 
 ---
 
-### Phase 3 — Core High-Level Design (Parallel, Light)
-Watch **[designKarle Playlists](https://www.youtube.com/@designKarle/playlists)** (Hindi + English, Node.js-friendly) in this exact order:
+### Phase 3 — Core High-Level Design (Parallel, Complete HLD — 40 Videos)
+Watch **[designKarle Playlists](https://www.youtube.com/@designKarle/playlists)** in this exact order:
+1. **`The Ultimate System Design Playlist` (22 videos)** — Core HLD concepts
+2. **`Capacity Estimations / Back-of-the-Envelope` (2 videos)** — QPS, storage, bandwidth
+3. **`System Design Playlist (HLD)` (16 videos)** — Real-world case studies
+
+*(Skip designKarle's duplicate `Low Level Design (28)` & `Design Patterns (23)` playlists — use the main LLD playlist above instead.)*
+
+**One-Shot Shortcut:**
+- [ ] **[System Design Complete Course — 10+ Hours (Hindi + English)](https://www.youtube.com/watch?v=5XmZK5fls5w)** (Caching, CAP Theorem, Consistent Hashing, Sharding, Scaling & more)
+
+**Core Topics Covered:**
 - [ ] Monolith vs Microservices
 - [ ] Scaling Fundamentals (Vertical vs Horizontal, 0 → 1M Users)
 - [ ] Proxies, Reverse Proxies, API Gateway & Load Balancers (L4 vs L7, algorithms)
@@ -55,7 +65,8 @@ Apply everything to real-world systems:
 - [ ] Browse **[System Design 101 (ByteByteGo)](https://github.com/ByteByteGoHq/system-design-101)** (visual explainers for Netflix, Uber, Airbnb, Discord)
 - [ ] Read **[How Discord Stores Trillions of Messages](https://discord.com/blog/how-discord-stores-trillions-of-messages)** (MongoDB → Cassandra → ScyllaDB)
 - [ ] Read **[Sharding & IDs at Instagram](https://instagram-engineering.com/sharding-ids-at-instagram-1cf5a71e5a5c)** (64-bit sortable IDs in Postgres)
-- [ ] Watch real-world architecture videos on **[designKarle](https://www.youtube.com/@designKarle/playlists)** (IRCTC, Uber, BookMyShow, Netflix, WhatsApp, Instagram)
+- [ ] Watch real-world architecture videos on **[designKarle](https://www.youtube.com/@designKarle/playlists)** (Uber, BookMyShow, Netflix, WhatsApp, Instagram)
+- [ ] Build the **[IRCTC Backend Project — 32 Videos](https://youtube.com/playlist?list=PLhNPruYZ0mVOF-poB1cDcU8ICktc_ehxs)** ([GitHub Repo](https://github.com/designkarle/irctc-backend)) — Node.js, PostgreSQL/Prisma, Redis seat locking, Kafka, Docker
 - [ ] Practice 3–4 classic LLD problems from **[Awesome Low-Level Design](https://github.com/ashishps1/awesome-low-level-design)** (Parking Lot, Elevator, LRU Cache, BookMyShow)
 - [ ] Read **[The Illustrated Children's Guide to Kubernetes (CNCF)](https://www.cncf.io/phippy/)** when starting Docker & deployment
 
@@ -74,7 +85,9 @@ Apply everything to real-world systems:
 
 ### YouTube Playlists & Channels
 - **LLD Full Course (UML, SOLID, Patterns, Projects):** [YouTube Playlist](https://www.youtube.com/playlist?list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT)
-- **HLD, Scaling, Networking & Production Backend (Hindi + English):** [designKarle Playlists](https://www.youtube.com/@designKarle/playlists)
+- **HLD, Scaling, Networking & Case Studies (Hindi + English):** [designKarle Playlists](https://www.youtube.com/@designKarle/playlists)
+- **System Design Complete Course (10+ Hours One-Shot):** [YouTube Video](https://www.youtube.com/watch?v=5XmZK5fls5w)
+- **IRCTC Backend Project (Node.js + Kafka + Docker, 32 Videos):** [YouTube Playlist](https://youtube.com/playlist?list=PLhNPruYZ0mVOF-poB1cDcU8ICktc_ehxs) | [GitHub Repo](https://github.com/designkarle/irctc-backend)
 - **Java OOP Deep Dive (Interview & College Prep):** [Kunal Kushwaha — OOP in Java Playlist](https://www.youtube.com/playlist?list=PL9gnSGHSqcno1G3XjUbwzXHL8_EttOuKk)
 - **Backend Networking (DNS, TLS/HTTPS, Proxies):** [Hussein Nasser (`@hnasr`)](https://www.youtube.com/@hnasr)
 - **Visual System Design & Concepts:** [ByteByteGo](https://github.com/ByteByteGoHq/system-design-101) & freeCodeCamp (*System Design Concepts* / *Gaurav Sen*)

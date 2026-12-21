@@ -8,9 +8,9 @@ A complete, step-by-step sequence combining my **LLD track**, **HLD playlists**,
 
 ### Phase 1 — Foundations & Quick Visual Wins (Week 1)
 Build strong intuition fast before diving deep into code.
-- [x] **Lecture 01** — What is LLD? DSA vs LLD & QuickRide Case Study (`Lecture 01/Notes.pdf`)
-- [x] **Lecture 02** — Abstraction & Encapsulation (`Lecture 02/`)
-- [x] **Lecture 03** — Inheritance & Polymorphism (`Lecture 03/`)
+- [x] **Lecture 01** — What is LLD? DSA vs LLD & QuickRide Case Study (`LLD/Lecture 01/Notes.pdf`)
+- [x] **Lecture 02** — Abstraction & Encapsulation (`LLD/Lecture 02/`)
+- [x] **Lecture 03** — Inheritance & Polymorphism (`LLD/Lecture 03/`)
 - [ ] Read **[How DNS Works](https://howdns.works/)** (comic)
 - [ ] Read **[How HTTPS Works](https://howhttps.works/)** (comic)
 - [ ] Read **[The S.O.L.I.D Principles in Pictures](https://medium.com/backticks-tildes/the-s-o-l-i-d-principles-in-pictures-b34ce2f1e898)** before starting SOLID lectures
@@ -91,6 +91,8 @@ Apply everything to real-world systems:
 - **Java OOP Deep Dive (Interview & College Prep):** [Kunal Kushwaha — OOP in Java Playlist](https://www.youtube.com/playlist?list=PL9gnSGHSqcno1G3XjUbwzXHL8_EttOuKk)
 - **Backend Networking (DNS, TLS/HTTPS, Proxies):** [Hussein Nasser (`@hnasr`)](https://www.youtube.com/@hnasr)
 - **Visual System Design & Concepts:** [ByteByteGo](https://github.com/ByteByteGoHq/system-design-101) & freeCodeCamp (*System Design Concepts* / *Gaurav Sen*)
+- **HLD Notes & Primer (GitHub):** [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)
+- **Additional LLD Code Reference (GitHub):** [designkarle/Low-Level-Design](https://github.com/designkarle/Low-Level-Design)
 
 ### Java Tutorials (for SESD)
 - **[JAVA Beginner to Advance Series (YouTube Playlist)](https://www.youtube.com/playlist?list=PLQEaRBV9gAFsR15tNo2QLF9d2qc-c018p)** — Core Java, JVM/JDK/JRE, OOPs, Exceptions, Lambdas, Collections & Spring Boot (Hindi + English)

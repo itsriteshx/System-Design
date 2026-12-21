@@ -1,13 +1,13 @@
 # System-Design
 
-System Design (LLD & HLD) lecture notes and **C++** implementations.
+System Design (LLD & HLD), Java (SESD), Case Studies, and Backend Projects.
 
-Each lecture folder contains:
-- `Notes.pdf` — lecture notes
-- C++ code implementations
+## Folders
+- **[`LLD/`](./LLD/)** — Low-Level Design lectures (`Lecture 01`, `Lecture 02`, `Lecture 03`, ...) with `Notes.pdf` and C++/JS code
+- **[`HLD/`](./HLD/)** — High-Level Design notes, scaling, networking, caching, databases & estimation
+- **[`Java/`](./Java/)** — Java syntax, OOP, Collections & SESD practice
+- **[`Case-Studies/`](./Case-Studies/)** — Real-world case studies, comics & outage postmortems
+- **[`Projects/`](./Projects/)** — Hands-on backend & machine coding projects
 
-## Roadmap & Progress
-
-- [x] **Lecture 01** (`Lecture 01/Notes.pdf`) — What is LLD? DSA vs LLD & QuickRide Case Study
-- [ ] **Lecture 02** — OOPs Basics (Abstraction, Encapsulation, Inheritance, Polymorphism)
-- [ ] **Lecture 03+** — UML Diagrams, SOLID Principles, Design Patterns, Machine Coding Projects
+## Roadmap & Links
+See **[RESOURCES.md](./RESOURCES.md)** for the full 4-phase study sequence and all verified links.

@@ -1,0 +1,79 @@
+public class Abstraction {
+    // Interface acting like C++ abstract base class with pure virtual functions
+    interface Car {
+        void startEngine();
+        void shiftGear(int gear);
+        void accelerate();
+        void brake();
+        void stopEngine();
+    }
+
+    static class SportsCar implements Car {
+        String brand;
+        String model;
+        boolean isEngineOn;
+        int currentSpeed;
+        int currentGear;
+
+        SportsCar(String brand, String model) {
+            this.brand = brand;
+            this.model = model;
+            this.isEngineOn = false;
+            this.currentSpeed = 0;
+            this.currentGear = 0;
+        }
+
+        @Override
+        public void startEngine() {
+            isEngineOn = true;
+            System.out.println(brand + " " + model + " : Engine starts with a roar!");
+        }
+
+        @Override
+        public void shiftGear(int gear) {
+            if (!isEngineOn) {
+                System.out.println(brand + " " + model + " : Engine is off! Cannot Shift Gear.");
+                return;
+            }
+            currentGear = gear;
+            System.out.println(brand + " " + model + " : Shifted to gear " + currentGear);
+        }
+
+        @Override
+        public void accelerate() {
+            if (!isEngineOn) {
+                System.out.println(brand + " " + model + " : Engine is off! Cannot accelerate.");
+                return;
+            }
+            currentSpeed += 20;
+            System.out.println(brand + " " + model + " : Accelerating to " + currentSpeed + " km/h");
+        }
+
+        @Override
+        public void brake() {
+            currentSpeed -= 20;
+            if (currentSpeed < 0) currentSpeed = 0;
+            System.out.println(brand + " " + model + " : Braking! Speed is now " + currentSpeed + " km/h");
+        }
+
+        @Override
+        public void stopEngine() {
+            isEngineOn = false;
+            currentGear = 0;
+            currentSpeed = 0;
+            System.out.println(brand + " " + model + " : Engine turned off.");
+        }
+    }
+
+    public static void main(String[] args) {
+        Car myCar = new SportsCar("Ford", "Mustang");
+
+        myCar.startEngine();
+        myCar.shiftGear(1);
+        myCar.accelerate();
+        myCar.shiftGear(2);
+        myCar.accelerate();
+        myCar.brake();
+        myCar.stopEngine();
+    }
+}
